@@ -7,11 +7,11 @@ CamelCase is preferred and try to be as clear as possible.
 #### Hungarian notation
 Use this when necessary to make the code clear and readable, but don't overdo it. We want to avoid variables like pmzqrVariableName
 
-We might want to add more prefixes in the future as they become relevant: 
-
  * Pointer variable: p 
  * Class member: m
  * Function parameter: t
+
+We might want to add more prefixes in the future as they become relevant. Suggestions are welcome.
 
 #### Used in a sentence:
 
@@ -33,6 +33,6 @@ private:
   int m_data;
 };
 ```
-More examples: 
-[Microsoft examples](https://docs.microsoft.com/en-us/windows/desktop/stg/coding-style-conventions)
-[Wikipedia examples](https://en.wikipedia.org/wiki/Hungarian_notation)
+More examples and info: 
+* [Microsoft examples](https://docs.microsoft.com/en-us/windows/desktop/stg/coding-style-conventions)
+* [Wikipedia examples](https://en.wikipedia.org/wiki/Hungarian_notation)
