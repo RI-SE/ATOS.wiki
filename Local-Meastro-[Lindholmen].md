@@ -13,6 +13,8 @@ PSK: 123maestro
 ### Misc
 SSH: Enabled
 
+Local IP: 192.168.1.104   (NOTE this IP is DHCP-based and may change. Do **NOT** hardcode this IP.)
+
 ### Account
 Username: asta
 
