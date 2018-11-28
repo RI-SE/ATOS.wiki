@@ -6,3 +6,6 @@
 
 ### Setup and build tools
 * [Maestro CMake information](https://github.com/RI-SE/Maestro/wiki/CMake)
+
+### Server
+* [Lindholmen Local Maestro Test Server](https://github.com/RI-SE/Maestro/wiki/Local-Meastro-%5BLindholmen%5D)
