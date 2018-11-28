@@ -9,6 +9,10 @@ SSID: linksys_2.4GHz
 PSK: 123maestro
 
 ## Pi:
+
+### Misc
+SSH: Enabled
+
 ### Account
 Username: asta
 
