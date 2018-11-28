@@ -9,6 +9,7 @@ SSID: linksys_2.4GHz
 PSK: 123maestro
 
 ## Pi:
+### Account
 Username: asta
 
 Password: zero
