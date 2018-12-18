@@ -9,3 +9,6 @@
 
 ### Server
 * [Lindholmen Maestro Test Server](https://github.com/RI-SE/Maestro/wiki/Local-Meastro-%5BLindholmen%5D)
+
+### Releases
+* [Releases](https://github.com/RI-SE/Maestro/wiki/Releases)
