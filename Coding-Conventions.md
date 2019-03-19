@@ -13,7 +13,8 @@ int lapCounterRuralRoad;
 Classes should start with uppercase and stucts generally with lowercase. Variables always with lowercase. 
 
 ```cpp
-class Rectangle {
+class Rectangle 
+{
     int width, height;
   public:
     void set_values (int,int);
@@ -22,7 +23,8 @@ class Rectangle {
 ```
 
 ```cpp
-struct product {
+struct product 
+{
   int weight;
   double price;
 } ;
@@ -37,12 +39,14 @@ Use this when necessary to make the code clear and readable, but don't overdo it
 
 We might want to add more prefixes in the future as they become relevant. Suggestions are welcome.
 
+Use tabs when entering a new block of code and put brackets on new lines. 
+
 #### Used in a sentence with C++:
 
 ```cpp
 class ExampleClass
 {
-public:
+  public:
   ExampleClass(int t_data)
     : m_data(t_data)
   {
@@ -58,13 +62,12 @@ private:
 };
 ```
 
-In the above examples also note the indentation. Use tabs when entering a new block of code and put brackets on new lines. 
-
 #### Used in a sentence with C:
 ```C
 #include <stdio.h>
 
-int main(void){
+int main(void)
+{
     /************************************************************************************
      * Function: int main(void)
      * Input   : none
@@ -78,7 +81,8 @@ int main(void){
 
     returnOnInvestment = (100 * (revenue - cost)) / cost;
 
-    if (roi >= 0) {                
+    if (roi >= 0) 
+    {                
         printf ("%d\n", returnOnInvestment );
     }
 
