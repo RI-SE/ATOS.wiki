@@ -58,6 +58,8 @@ private:
 };
 ```
 
+In the above examples also note the indentation. Use tabs when entering a new block of code and put brackets on new lines. 
+
 #### Used in a sentence with C:
 ```C
 #include <stdio.h>
