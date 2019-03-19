@@ -16,7 +16,7 @@ Classes should start with uppercase and stucts generally with lowercase. Variabl
 class Rectangle 
 {
     int width, height;
-  public:
+    public:
     void set_values (int,int);
     int area (void);
 } rect;
@@ -25,8 +25,8 @@ class Rectangle
 ```cpp
 struct product 
 {
-  int weight;
-  double price;
+    int weight;
+    double price;
 } ;
 ```
 
@@ -46,19 +46,19 @@ Use tabs when entering a new block of code and put brackets on new lines.
 ```cpp
 class ExampleClass
 {
-  public:
-  ExampleClass(int t_data)
-    : m_data(t_data)
-  {
-  }
+    public:
+    ExampleClass(int t_data)
+      : m_data(t_data)
+    {
+    }
   
-  int getData() const
-  {
-    return m_data;
-  }
+    int getData() const
+    {
+      return m_data;
+    }
   
 private:
-  int m_data;
+    int m_data;
 };
 ```
 
@@ -68,12 +68,12 @@ private:
 
 int main(void)
 {
-    /************************************************************************************
-     * Function: int main(void)
-     * Input   : none
-     * Output  : Returns 0 on success
-     * Procedure: Prints 2016's return on investment in percent if it is not negative.
-     ************************************************************************************/
+   /************************************************************************************
+    * Function: int main(void)
+    * Input   : none
+    * Output  : Returns 0 on success
+    * Procedure: Prints 2016's return on investment in percent if it is not negative.
+    ************************************************************************************/
     int revenue = 80;               
     int cost = 50;
 
