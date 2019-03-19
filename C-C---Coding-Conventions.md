@@ -1,3 +1,5 @@
+# C/C++ Coding Conventions
+
 The goal of this document is to establish some standards and conventions for writing C and C++ code. The aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future.  
 
 ## Naming
