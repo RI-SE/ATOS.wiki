@@ -3,6 +3,17 @@ The goal of this document is to establish some standards and conventions for wri
 ## Naming
 
 CamelCase is preferred and try to be as clear as possible. 
+```cpp
+int totalSum = 0;
+```
+
+Classes should start with uppercase and stucts generally with lowercase. Variables always with lowercase. 
+```cpp
+struct product {
+  int weight;
+  double price;
+} ;
+```
 
 #### Hungarian notation
 Use this when necessary to make the code clear and readable, but don't overdo it. We want to avoid variables like pmzqrVariableName
