@@ -71,15 +71,15 @@ int main(void){
      * Output  : Returns 0 on success
      * Procedure: Prints 2016's return on investment in percent if it is not negative.
      ************************************************************************************/
-    int revenue = 80;               // as of 2016
+    int revenue = 80;               
     int cost = 50;
 
-    int roi;                        // return on investment in percent
+    int returnOnInvestment;                       
 
-    roi = (100 * (revenue - cost)) / cost;  // formula from accounting book
+    returnOnInvestment = (100 * (revenue - cost)) / cost;
 
-    if (roi >= 0) {                 // we don't care about negative roi
-        printf ("%d\n", roi);
+    if (roi >= 0) {                
+        printf ("%d\n", returnOnInvestment );
     }
 
     return 0;
