@@ -5,9 +5,20 @@ The goal of this document is to establish some standards and conventions for wri
 CamelCase is preferred and try to be as clear as possible. 
 ```cpp
 int totalSum = 0;
+int lapCounterRuralRoad;
 ```
 
 Classes should start with uppercase and stucts generally with lowercase. Variables always with lowercase. 
+
+```cpp
+class Rectangle {
+    int width, height;
+  public:
+    void set_values (int,int);
+    int area (void);
+} rect;
+```
+
 ```cpp
 struct product {
   int weight;
