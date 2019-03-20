@@ -7,6 +7,43 @@ In general the aim is write code that is easy to understand for a reader, which 
 ## Indentation
 By default a tab stop is 8 spaces, it is up to you if you want to press space 8 times or tab once. (But please use tabs)  
 
+Two examples:
+
+```cpp
+class ExampleClass{
+        public:
+        ExampleClass(int t_data)
+        : m_data(t_data){
+        }
+  
+        int getData() const{
+            return m_data;
+        }
+  
+private:
+        int m_data;
+};
+```
+
+```C
+#include <stdio.h>
+
+int main(void){
+        int revenue = 80;               
+        int cost = 50;
+
+        int returnOnInvestment;                       
+
+        returnOnInvestment = (100 * (revenue - cost)) / cost;
+
+        if (roi >= 0) {                
+            printf ("%d\n", returnOnInvestment );
+        }
+
+        return 0;
+}
+```
+
 ## Brackets
 Put brackets on the same line as the statement.
 ```cpp
@@ -86,45 +123,6 @@ In general every .c files should have an associated .h file. Headers should have
 #define __file_H
 ...
 #endif // __file_H
-```
-
-#### Used in a sentence with C++:
-
-```cpp
-class ExampleClass{
-    public:
-    ExampleClass(int t_data)
-      : m_data(t_data){
-    }
-  
-    int getData() const{
-      return m_data;
-    }
-  
-private:
-    int m_data;
-};
-```
-
-#### Used in a sentence with C:
-
-```C
-#include <stdio.h>
-
-int main(void){
-    int revenue = 80;               
-    int cost = 50;
-
-    int returnOnInvestment;                       
-
-    returnOnInvestment = (100 * (revenue - cost)) / cost;
-
-    if (roi >= 0) {                
-        printf ("%d\n", returnOnInvestment );
-    }
-
-    return 0;
-}
 ```
 
 ## Övrigt
