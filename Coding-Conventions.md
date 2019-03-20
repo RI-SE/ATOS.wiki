@@ -2,18 +2,20 @@
 
 The goal of this document is to establish some standards and conventions for writing C and C++ code. 
 
-In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved?"
+In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved.
 
 ## Naming
 
-Try to be as clear as possible, functions should make clear what it does and variables, classes and structs should be clear what they are. When using long names CamelCase is preferred. 
+Try to be as clear as possible, functions should make clear what it does and variables, classes and structs should be named so it is clear what they represent. When using long names CamelCase is preferred. 
 ```cpp
 int totalSum = 0;
 int lapCounterRuralRoad;
 ```
-When part of a class or struct the variable name can be kept short (see Rectangle class and product struct). 
 
 Classes should start with uppercase and stucts generally with lowercase. Variables always with lowercase. 
+
+When a variable is part of a class or struct the variable name can be kept short (see Rectangle class and product struct). 
+
 
 ```cpp
 class Rectangle 
@@ -35,7 +37,7 @@ struct product
 
 #### Prefixes and Suffixes
 
-Try to include unit names when applicable to make it easy to read and spot conversion misstakes. 
+Try to include unit names when applicable to make it easy to read and spot conversion misstakes.  
 
 ```cpp
 int deltaTimeMs;
@@ -102,13 +104,22 @@ int main(void)
 
 ## No magic numbers
 
-A magic number is a number used in source code which is called magic because no-one has a clue what it means including the author after lets say three months. Instead use syntax like this:
+A magic number is a number used in source code which is called magic because no-one has a clue what it means including the author after lets say three months. Instead use defines or enums in a syntax like this:
 
 ```C
 #define HEARTBEAT_TIME_MS 10
 ```
-or enums or variable with a clear name.
+Or variable with a clear name.
 
+## h files
+In general every .c files should have an associated .h file. Headers should have header guards and include everything necessary for it to work
+
+```C
+#ifndef __file_H
+#define __file_H
+...
+#endif // __file_H
+```
 
 ## More examples and info: 
 * [Microsoft examples](https://docs.microsoft.com/en-us/windows/desktop/stg/coding-style-conventions)
