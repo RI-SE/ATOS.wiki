@@ -15,6 +15,18 @@ if ( goingToCrash() ) {
         }
 ```
 
+The closing brace is alone on the closing line except in the case of an else if statment:
+
+```cpp
+        if ( goingToCrash() ) {
+		..
+	} else if ( maybeGoingToCrash() ) {
+		...
+	} else {
+		....
+	}
+```
+
  Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
 
 ## Naming
