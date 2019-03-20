@@ -18,8 +18,7 @@ When a variable is part of a class or struct the variable name can be kept short
 
 
 ```cpp
-class Rectangle 
-{
+class Rectangle {
     int width, height;
     public:
     void set_values (int,int);
@@ -28,8 +27,7 @@ class Rectangle
 ```
 
 ```cpp
-struct product 
-{
+struct product {
     int weight;
     double price;
 } ;
@@ -61,16 +59,13 @@ Use tabs when entering a new block of code and put brackets on new lines. Always
 #### Used in a sentence with C++:
 
 ```cpp
-class ExampleClass
-{
+class ExampleClass{
     public:
     ExampleClass(int t_data)
-      : m_data(t_data)
-    {
+      : m_data(t_data){
     }
   
-    int getData() const
-    {
+    int getData() const{
       return m_data;
     }
   
@@ -84,8 +79,7 @@ private:
 ```C
 #include <stdio.h>
 
-int main(void)
-{
+int main(void){
     int revenue = 80;               
     int cost = 50;
 
@@ -93,8 +87,7 @@ int main(void)
 
     returnOnInvestment = (100 * (revenue - cost)) / cost;
 
-    if (roi >= 0) 
-    {                
+    if (roi >= 0) {                
         printf ("%d\n", returnOnInvestment );
     }
 
