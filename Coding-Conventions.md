@@ -49,7 +49,7 @@ int deltaTimeMs;
 int totalCarWeightKg;
 ```
 
-#### Indentation and brackets
+## Indentation and brackets
 Use tabs when entering a new block of code and put brackets on new lines. Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
 
 #### Used in a sentence with C++:
@@ -96,7 +96,7 @@ int main(void)
 }
 ```
 
-### No magic numbers
+## No magic numbers
 
 A magic number is a number used in source code which is called magic because no-one has a clue what it means including the author after lets say three months. Instead use syntax like this:
 
