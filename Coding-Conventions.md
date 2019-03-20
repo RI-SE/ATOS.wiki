@@ -5,7 +5,7 @@ The goal of this document is to establish some standards and conventions for wri
 In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved.
 
 ## Indentation
-By default a tab stop is 8 spaces, it is up to you if you want to press space 8 times or tab once. 😄 
+By default a tab stop is 8 spaces, it is up to you if you want to press space 8 times or tab once. (But please use tabs)  
 
 ## Brackets
 Put brackets on the same line as the statement.
@@ -18,13 +18,13 @@ if ( goingToCrash() ) {
 The closing bracket is  alone on the closing line except in the case of an else if statment which should look like this:
 
 ```cpp
-        if ( goingToCrash() ) {
-		..
-	} else if ( maybeGoingToCrash() ) {
-		...
-	} else {
-		....
-	}
+if ( goingToCrash() ) {
+	..
+} else if ( maybeGoingToCrash() ) {
+	...
+} else {
+	....
+}
 ```
 
 Always use brackets even if there is only a single if statement. This provides a more consistent look and makes it more explicit for the reader.   
