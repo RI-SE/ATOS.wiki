@@ -78,6 +78,15 @@ Use this when necessary to make the code clear and readable, but don't overdo it
 We might want to add more prefixes in the future as they become relevant. Suggestions are welcome. 
 * [Wikipedia examples on hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
+## h files
+In general every .c files should have an associated .h file. Headers should have header guards and include everything necessary for it to work
+
+```C
+#ifndef __file_H
+#define __file_H
+...
+#endif // __file_H
+```
 
 #### Used in a sentence with C++:
 
@@ -127,15 +136,7 @@ A magic number is a number used in source code which is called magic because no-
 ```
 Or variable with a clear name.
 
-## h files
-In general every .c files should have an associated .h file. Headers should have header guards and include everything necessary for it to work
 
-```C
-#ifndef __file_H
-#define __file_H
-...
-#endif // __file_H
-```
 
 ## More examples and info: 
 * [Microsoft examples](https://docs.microsoft.com/en-us/windows/desktop/stg/coding-style-conventions)
