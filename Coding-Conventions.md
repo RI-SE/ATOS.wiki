@@ -1,10 +1,13 @@
 # C/C++ Coding Conventions
 
-The goal of this document is to establish some standards and conventions for writing C and C++ code. The aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future.  
+The goal of this document is to establish some standards and conventions for writing C and C++ code. 
+
+In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved?"
 
 ## Naming
 
-CamelCase is preferred and try to be as clear as possible. 
+CamelCase is preferred and try to be as clear as possible. When part of a class or struct the variable name can be kept short (see Rectangle class and product struct). 
+
 ```cpp
 int totalSum = 0;
 int lapCounterRuralRoad;
