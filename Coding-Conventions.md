@@ -12,7 +12,7 @@ Put brackets on the same line as the statement.
 ```cpp
 if ( goingToCrash() ) {
         doNot();
-        }
+}
 ```
 
 The closing brace is alone on the closing line except in the case of an else if statment:
