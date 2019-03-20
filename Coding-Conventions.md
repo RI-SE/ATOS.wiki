@@ -15,7 +15,7 @@ if ( goingToCrash() ) {
 }
 ```
 
-The closing brace is alone on the closing line except in the case of an else if statment:
+The closing bracket is  alone on the closing line except in the case of an else if statment which should look like this:
 
 ```cpp
         if ( goingToCrash() ) {
@@ -27,11 +27,11 @@ The closing brace is alone on the closing line except in the case of an else if 
 	}
 ```
 
- Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
+Always use brackets even if there is only a single if statement. This provides a more consistent look and makes it more explicit for the reader.   
 
 ## Naming
 
-Try to be as clear as possible, functions should make clear what it does and variables, classes and structs should be named so it is clear what they represent. When using long names camelCase is preferred. 
+Try to be as clear as possible, a function should make clear what it does and variables, classes and structs should be named so it is clear what they represent. When using long names camelCase is preferred. 
 ```cpp
 int totalSum = 0;
 int lapCounterRuralRoad;
