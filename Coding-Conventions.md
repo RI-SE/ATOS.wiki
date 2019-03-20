@@ -31,11 +31,13 @@ The closing brace is alone on the closing line except in the case of an else if 
 
 ## Naming
 
-Try to be as clear as possible, functions should make clear what it does and variables, classes and structs should be named so it is clear what they represent. When using long names CamelCase is preferred. 
+Try to be as clear as possible, functions should make clear what it does and variables, classes and structs should be named so it is clear what they represent. When using long names camelCase is preferred. 
 ```cpp
 int totalSum = 0;
 int lapCounterRuralRoad;
 ```
+
+If you have a random integer loop counter, it is probably ok to call it "i" or something similiar. There is often little chance of it being misunderstood. 
 
 Classes should start with uppercase and stucts generally with lowercase. Variables always with lowercase. 
 
