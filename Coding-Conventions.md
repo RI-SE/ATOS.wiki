@@ -45,12 +45,12 @@ We might want to add more prefixes in the future as they become relevant. Sugges
 Try to include unit names when applicable to make it easy to read and spot conversion misstakes. 
 
 ```cpp
-uint32 deltaTimeMs;
+int32 deltaTimeMs;
 int totalCarWeightKg;
 ```
 
-#### Indentation
-Use tabs when entering a new block of code and put brackets on new lines. 
+#### Indentation and brackets
+Use tabs when entering a new block of code and put brackets on new lines. Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
 
 #### Used in a sentence with C++:
 
@@ -94,6 +94,15 @@ int main(void)
     return 0;
 }
 ```
+
+### No magic numbers
+
+A magic number is a number used in source code which is called magic because no-one has a clue what it means including the author after lets say three months. Instead use syntax like this:
+
+```C
+#define HEARTBEAT_TIME_MS 10
+```
+or enums or variable with a clear name.
 
 
 More examples and info: 
