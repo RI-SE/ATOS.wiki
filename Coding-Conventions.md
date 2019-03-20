@@ -4,6 +4,19 @@ The goal of this document is to establish some standards and conventions for wri
 
 In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved.
 
+## Indentation
+By default a tab stop is 8 spaces, it is up to you if you want to press space 8 times or tab once. 😄 
+
+## Brackets
+Put brackets on the same line as the statement.
+```cpp
+if ( goingToCrash() ) {
+        doNot();
+        }
+```
+
+ Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
+
 ## Naming
 
 Try to be as clear as possible, functions should make clear what it does and variables, classes and structs should be named so it is clear what they represent. When using long names CamelCase is preferred. 
@@ -52,9 +65,6 @@ Use this when necessary to make the code clear and readable, but don't overdo it
 We might want to add more prefixes in the future as they become relevant. Suggestions are welcome. 
 * [Wikipedia examples on hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
-
-## Indentation and brackets
-Use tabs when entering a new block of code and put brackets on new lines. Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
 
 #### Used in a sentence with C++:
 
