@@ -27,7 +27,7 @@ if ( goingToCrash() ) {
 }
 ```
 
-Always use brackets even if there is only a single if statement. This provides a more consistent look and makes it more explicit for the reader.   
+Always use brackets even if there is a single statment following an if-statement. This provides a more consistent look and makes it more explicit for the reader.   
 
 ## Naming
 
@@ -37,12 +37,11 @@ int totalSum = 0;
 int lapCounterRuralRoad;
 ```
 
-If you have a random integer loop counter, it is probably ok to call it "i" or something similiar. There is often little chance of it being misunderstood. 
+If you have a random loop counter, it is probably ok to call it "i" or something similiar. There is often little chance of it being misunderstood. 
 
 Classes should start with uppercase and stucts generally with lowercase. Variables always with lowercase. 
 
 When a variable is part of a class or struct the variable name can be kept short (see Rectangle class and product struct). 
-
 
 ```cpp
 class Rectangle {
@@ -62,7 +61,7 @@ struct product {
 
 #### Prefixes and Suffixes
 
-Try to include unit names when applicable to make it easy to read and spot conversion misstakes.  
+Try to include units when applicable to make it easy to read and spot conversion misstakes.  
 
 ```cpp
 int deltaTimeMs;
@@ -119,7 +118,7 @@ int main(void){
 }
 ```
 
-## No magic numbers
+## Övrigt
 
 A magic number is a number used in source code which is called magic because no-one has a clue what it means including the author after lets say three months. Instead use defines or enums in a syntax like this:
 
