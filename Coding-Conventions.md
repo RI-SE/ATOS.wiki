@@ -40,7 +40,8 @@ Use this when necessary to make the code clear and readable, but don't overdo it
  * Class member: m
  * Function parameter: t
 
-We might want to add more prefixes in the future as they become relevant. Suggestions are welcome.
+We might want to add more prefixes in the future as they become relevant. Suggestions are welcome. 
+* [Wikipedia examples on hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
 Try to include unit names when applicable to make it easy to read and spot conversion misstakes. 
 
@@ -106,6 +107,6 @@ A magic number is a number used in source code which is called magic because no-
 or enums or variable with a clear name.
 
 
-More examples and info: 
+## More examples and info: 
 * [Microsoft examples](https://docs.microsoft.com/en-us/windows/desktop/stg/coding-style-conventions)
-* [Wikipedia examples](https://en.wikipedia.org/wiki/Hungarian_notation)
+
