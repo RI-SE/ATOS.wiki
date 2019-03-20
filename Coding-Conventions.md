@@ -11,7 +11,8 @@ Two examples:
 
 ```cpp
 class ExampleClass{
-        public:
+
+    public:
         ExampleClass(int t_data)
         : m_data(t_data){
         }
@@ -20,7 +21,7 @@ class ExampleClass{
             return m_data;
         }
   
-private:
+    private:
         int m_data;
 };
 ```
@@ -29,6 +30,7 @@ private:
 #include <stdio.h>
 
 int main(void){
+
         int revenue = 80;               
         int cost = 50;
 
