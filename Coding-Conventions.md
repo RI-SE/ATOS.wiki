@@ -45,7 +45,7 @@ We might want to add more prefixes in the future as they become relevant. Sugges
 Try to include unit names when applicable to make it easy to read and spot conversion misstakes. 
 
 ```cpp
-int32 deltaTimeMs;
+int deltaTimeMs;
 int totalCarWeightKg;
 ```
 
@@ -74,6 +74,7 @@ private:
 ```
 
 #### Used in a sentence with C:
+
 ```C
 #include <stdio.h>
 
