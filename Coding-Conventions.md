@@ -33,7 +33,16 @@ struct product
 } ;
 ```
 
-#### Prefixes, Suffixes and Hungarian notation
+#### Prefixes and Suffixes
+
+Try to include unit names when applicable to make it easy to read and spot conversion misstakes. 
+
+```cpp
+int deltaTimeMs;
+int totalCarWeightKg;
+```
+
+#### Hungarian notation
 Use this when necessary to make the code clear and readable, but don't overdo it. We want to avoid variables like pmzqrVariableName
 
  * Pointer variable: p 
@@ -43,12 +52,6 @@ Use this when necessary to make the code clear and readable, but don't overdo it
 We might want to add more prefixes in the future as they become relevant. Suggestions are welcome. 
 * [Wikipedia examples on hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 
-Try to include unit names when applicable to make it easy to read and spot conversion misstakes. 
-
-```cpp
-int deltaTimeMs;
-int totalCarWeightKg;
-```
 
 ## Indentation and brackets
 Use tabs when entering a new block of code and put brackets on new lines. Always use brackets even if there is only a single statement. This provides a more consistent look and makes it more explicit for the reader.   
