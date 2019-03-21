@@ -1,13 +1,12 @@
 # Files
 # ENUM
-
+~~~
 enum TEST_ENUM
 {
     TEST_OK = 0, /*!< Test ok */
     TEST_NOK     /*!< Test not ok */
-
 };
-
+~~~
 # Global Variables and Defines
 ~~~
 #define TEST_DEFINE 1024 /*!< Information about what the define does. */
