@@ -10,7 +10,7 @@ enum TEST_ENUM
 # Global Variables and Defines
 ~~~
 #define TEST_DEFINE 1024 /*!< Information about what the define does. */
-int testGloabalVariable /*< Information about the global variable */
+int testGloabalVariable /*!< Information about the global variable */
 ~~~
 # Functions
 ~~~
