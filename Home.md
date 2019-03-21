@@ -7,7 +7,7 @@ Welcome to the Maestro wiki!
 * [Coding Conventions ](https://github.com/RI-SE/Maestro/wiki/Coding-Conventions)
 * [Realease system](https://github.com/RI-SE/Maestro/wiki/Releases)
 
-### Set up 
+### Setup and build tools
 * [Maestro CMake information](https://github.com/RI-SE/Maestro/wiki/CMake)
 
 ### Local test server
