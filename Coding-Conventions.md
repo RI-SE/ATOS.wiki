@@ -5,7 +5,7 @@ The goal of this document is to establish some standards and conventions for wri
 In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved.
 
 ## Indentation
-By default a tab stop is 8 spaces, it is up to you if you want to press space 8 times or tab once. (But please use tabs)  
+By default a tab stop is 4 spaces, it is up to you if you want to press space 4 times or tab once. (But please use tabs)  
 
 Two examples:
 
