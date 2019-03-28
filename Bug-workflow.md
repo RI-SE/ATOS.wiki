@@ -4,14 +4,14 @@
 
 When a new bug is discovered this should be entered into the bug tracking system on github. 
 
-Here the person who finds the bug should try to add as much information about the bug as possible. 
+Here the person who finds the bug should try to add as much information about the bug as possible and to tag it with relevant tags and perhaps even with an associated milestone (ex release 2.3 or something similiar)
 
-For example, try to answer the following questions:
+At minimum, try to answer the following questions:
 * Which module or modules are affected by this bug?
 * How can this bug be replicated?
 * Which console/log printouts follow from the bug?
 
-Add screenshots, screen recordings or anything else of value that might help you in the future or someone else to pinpoint what is going on. 
+If possible add screenshots, screen recordings or anything else of value that might help you or someone else to replicate and pinpoint what is going on. 
 
 The bug should then be evaluated by the team which will decided what should be done about it. 
 
