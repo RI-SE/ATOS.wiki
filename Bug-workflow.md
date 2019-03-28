@@ -17,4 +17,4 @@ The bug should then be evaluated by the team which will decided what should be d
 
 For example a developer might find a bug which is actually due to a feature not being implemented yet. This bug will of course not get past the evaluation stage. The bug could also be of a nature that is not deemed necessary to fix.
 
-If the team decides that this is actually a bug the issue in question will be assigned a severity and then added to either the backlog or the next/current sprint. 
+If the team decides that this is actually a bug the issue in question will be assigned a severity and then added to either the backlog or the next/current sprint.
