@@ -7,6 +7,8 @@ Try to answer the following questions:
 * How can this bug be replicated?
 * Which console/log printouts follow from the bug?
 
+Add screenshots, screen recordings or anything else of value that might help you in the future or someone else to pinpoint what is going on. 
+
 The bug should then be evaluated by the team which will decided what should be done about it. 
 
 For example a developer might find a bug which is actually due to a feature not being implemented yet. This bug will of course not get past the evaluation stage. The bug could also be of a nature that is not deemed necessary to fix.
