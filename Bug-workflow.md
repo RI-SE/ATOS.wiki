@@ -1,8 +1,12 @@
 # Bug Workflow
 
-When a new bug is discovered this should be entered into the bug tracking system on github. Here the person who finds the bug has the opportunity to add as much information about the bug as possible. 
+![](https://github.com/RI-SE/Maestro/blob/fae645c8bb8cee6f33514fa5d6d8ab2f8eaa9d72/doc/DrawIOBugDiagram.png)
 
-Try to answer the following questions:
+When a new bug is discovered this should be entered into the bug tracking system on github. 
+
+Here the person who finds the bug should try to add as much information about the bug as possible. 
+
+For example, try to answer the following questions:
 * Which module or modules are affected by this bug?
 * How can this bug be replicated?
 * Which console/log printouts follow from the bug?
