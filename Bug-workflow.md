@@ -10,6 +10,7 @@ At minimum, try to answer the following questions:
 * Which module or modules are affected by this bug?
 * How can this bug be replicated?
 * Which console/log printouts follow from the bug?
+* What is the definition of the bug beeing fixed?
 
 If possible add screenshots, screen recordings or anything else of value that might help you or someone else to replicate and pinpoint what is going on. 
 
