@@ -4,6 +4,7 @@
 * [Git Workflow](https://github.com/RI-SE/Maestro/blob/master/doc/git-workflow/git_workflow.md)
 * [Coding Conventions ](https://github.com/RI-SE/Maestro/wiki/Coding-Conventions)
 * [Code Documentation](https://github.com/RI-SE/Maestro/wiki/Code-Documentation)
+* [Test Procedure](https://github.com/RI-SE/Maestro/wiki/Test-Procedure)
 * [Realeases](https://github.com/RI-SE/Maestro/wiki/Releases)
 
 ### Setup and build tools
