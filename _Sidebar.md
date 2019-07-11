@@ -5,7 +5,7 @@
 * [Coding Conventions ](https://github.com/RI-SE/Maestro/wiki/Coding-Conventions)
 * [Code Documentation](https://github.com/RI-SE/Maestro/wiki/Code-Documentation)
 * [Test Procedure](https://github.com/RI-SE/Maestro/wiki/Test-Procedure)
-* [Realeases](https://github.com/RI-SE/Maestro/wiki/Releases)
+* [Releases](https://github.com/RI-SE/Maestro/wiki/Releases)
 
 ### Setup and build tools
 * [Maestro CMake information](https://github.com/RI-SE/Maestro/wiki/CMake)
