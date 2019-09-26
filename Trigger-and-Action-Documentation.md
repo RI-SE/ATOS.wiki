@@ -13,6 +13,7 @@ The snippet below consists of the content from the configuration file which were
 
 
 The **first** row of this document describes the structure the server requires the content to follow. Also note that each parameter is separated by a semi-colon.
+
 It may be hard to read in raw text-form but the file is structured such as the table shown below:
 
 |  Trigger-IP | Trigger-Type[PARAM] |  Action-IP  |         Action-Type[PARAM]         |
