@@ -10,6 +10,16 @@ The snippet below consists of the content from the configuration file which were
 10.130.22.6;BRAKE[PRESSED];0.0.0.0;INFRASTRUCTURE[DENM_BRAKE_WARNING];
 10.130.22.6;BRAKE[PRESSED];10.130.22.6;MISC_DIGITAL_OUTPUT[ENABLE];
 ~~~
+
+
+The **first** row of this document describes the structure the server requires the content to follow. Also note that each parameter is separated by a semi-colon.
+It may be hard to read in raw text-form but the file is structured such as the table shown below:
+
+|  Trigger-IP | Trigger-Type[PARAM] |  Action-IP  |         Action-Type[PARAM]         |
+|:-----------:|:-------------------:|:-----------:|:----------------------------------:|
+| 10.130.22.6 |    BRAKE[PRESSED]   |   0.0.0.0   | INFRASTRUCTURE[DENM_BRAKE_WARNING] |
+| 10.130.22.6 |    BRAKE[PRESSED]   | 10.130.22.6 |     MISC_DIGITAL_OUTPUT[ENABLE]    |
+
 ### Config-file Contents
 
 #### Trigger-IP
@@ -23,16 +33,6 @@ The hostname for the object that you want to perform a specified action.
 
 #### Action-Type[PARAM]
 This follows the same rules as the Trigger-Type but using Action-Types instead. 
-
-The **first** row of this document describes the structure the server requires the content to follow. Also note that each parameter is separated by a semi-colon.
-It may be hard to read in raw text-form but the file is structured such as the table shown below:
-
-|  Trigger-IP | Trigger-Type[PARAM] |  Action-IP  |         Action-Type[PARAM]         |
-|:-----------:|:-------------------:|:-----------:|:----------------------------------:|
-| 10.130.22.6 |    BRAKE[PRESSED]   |   0.0.0.0   | INFRASTRUCTURE[DENM_BRAKE_WARNING] |
-| 10.130.22.6 |    BRAKE[PRESSED]   | 10.130.22.6 |     MISC_DIGITAL_OUTPUT[ENABLE]    |
-
-
 
 ### Example explanation
 In the demo this file was used in, we had only one object communicating with the server. The IP for this object was specified in the Trigger-IP as we wanted a trigger to happen when this object started to brake (defined as the Trigger-Type). 
