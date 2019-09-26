@@ -10,7 +10,7 @@ The snippet below consists of the content from the configuration file which were
 `10.130.22.6;BRAKE[PRESSED];10.130.22.6;MISC_DIGITAL_OUTPUT[ENABLE];`
 
 
-It may be hard to read in strict text-form but the file is structured such as the table shown below:
+It may be hard to read in raw text-form but the file is structured such as the table shown below:
 
 |  Trigger-IP | Trigger-Type[PARAM] |  Action-IP  |         Action-Type[PARAM]         |
 |:-----------:|:-------------------:|:-----------:|:----------------------------------:|
