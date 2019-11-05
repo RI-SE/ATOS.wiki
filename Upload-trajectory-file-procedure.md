@@ -1,7 +1,6 @@
-#  Test Procedure
+#  Upload file test procedure
 
-This instruction is a first draft of a testing procedure. Tests in this document are not considered as acceptance test for software, but rather a living document containing possible test procedures for testing different functionalities.
-
+This document describes the procedure for upload a trajectory file
 ## Setup
 
 When testing a new pull-request to any branch in any repository, the following programs should be used:
