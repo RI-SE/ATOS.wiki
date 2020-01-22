@@ -4,6 +4,9 @@ The goal of this document is to establish some standards and conventions for wri
 
 In general the aim is write code that is easy to understand for a reader, which might be a colleague or yourself in the future. Above all else try to write so that the code is understandable in the future for someone not directly involved.
 
+## Encapsulation
+TODO: split code into functions/methods/classes
+
 ## Indentation
 By default a tab stop is 4 spaces, it is up to you if you want to press space 4 times or tab once.
 
@@ -96,18 +99,52 @@ default:
 
 
 ## Naming
+In general, try to be as clear as possible - when it comes to style, your code should be readable above all else. If it is visually difficult to read your code the reader will subconsciously skip sections of code which are hard to take in, making the task of understanding what goes on inefficient.
 
-Try to be as clear as possible, a function should make clear what it does and variables, classes and structs should be named so it is clear what they represent. Using camelCase is mandatory. 
+### Functions
+A function should make clear what it does. A general rule of thumb is to use one verb and one noun:
+
 ```cpp
-int totalSum = 0;
-int lapCounterRuralRoad;
+pen.getNumberOfCats();
+pen.feedCat(string catName);
 ```
 
-If you use a loop counter, it is acceptable to call it "i" or something similiar. There is often little chance of it being misunderstood. 
+An exception is if the class you are using is a noun already and the method makes it clear what is done:
+```cpp
+cat.feed();
+```
 
-Classes should start with uppercase and structs generally with lowercase. Variables always with lowercase. 
+### Variables
+Variables, classes and structs should be named so it is clear what they represent and are intended for.
+```cpp
+char buffer[]; // Bad
+char tcpReceiveBuffer[]; // Good
+```
+Chances are if you have divided your code into appropriate functions/methods that the variable names can be kept short. If you find yourself having to use longer names to pin down the variable's intended use consider bringing sections of the code into a function where the context will make a shorter variable name usable.
+```cpp
+// Bad
+int main() {
+   char userControlTCPReceiveBuffer[];
+}
+```
+```cpp
+// Good
+int receiveFromUserControl(...) {
+   char tcpReceiveBuffer[];
+}
+```
 
-When a variable is part of a class or struct the variable name can be kept short (see Rectangle class and product struct). 
+Pluralise variable names which represent several things:
+```cpp
+List<Cat> cats;
+```
+
+Using camelCase is mandatory for variable names. 
+If you use a loop counter, it is acceptable to call it "i" or something similar. There is often little chance of it being misunderstood. 
+
+Classes should start with upper case, while instances of that class should start with a lower case letter. Variables always with lower case while const or constexpr variables should start with an upper case letter. 
+
+When a variable is part of a class or struct the variable name can be kept short (see Rectangle class and product struct). The same goes for variables local to a function.
 
 ```cpp
 class Rectangle {
@@ -134,16 +171,6 @@ int deltaTime_ms;
 int totalCarWeight_kg;
 ```
 
-#### Hungarian notation
-Use this when necessary to make the code clear and readable, but don't overdo it. We want to avoid variables like pmzqrVariableName
-
- * Pointer variable: p 
- * Class member: m
- * Function parameter: t
-
-We might want to add more prefixes in the future as they become relevant. Suggestions are welcome. 
-* [Wikipedia examples on hungarian notation](https://en.wikipedia.org/wiki/Hungarian_notation)
-
 ## h files
 In general every .c files should have an associated .h file. Headers should have header guards and include everything necessary for it to work and nothing more.
 
@@ -156,7 +183,7 @@ In general every .c files should have an associated .h file. Headers should have
 
 ## Miscellaneous
 
-A magic number is a number used in source code which is called magic because no-one has a clue what it means including, efter three months, the author. Instead use defines or enums in a syntax like this:
+A magic number is a number used in source code which is called magic because no-one has a clue what it means including, after three months, the author. Instead use defines or enums in a syntax like this:
 
 ```C
 #define HEARTBEAT_TIME_MS 10
