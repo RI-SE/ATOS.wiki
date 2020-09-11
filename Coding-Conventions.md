@@ -8,7 +8,7 @@ In general the aim is write code that is easy to understand for a reader, which 
 TODO: split code into functions/methods/classes
 
 ## Indentation
-By default a tab stop is 4 spaces, it is up to you if you want to press space 4 times or tab once.
+By default a tab stop is 4 spaces long and only contains one tab. Make sure that your tabs does not include white spaces.
 
 Two examples:
 
