@@ -15,17 +15,17 @@ Two examples:
 ```cpp
 class ExampleClass {
 
-    public:
-        ExampleClass(int t_data)
-        : m_data(t_data) {
-        }
-  
-        int getData() const {
-            return m_data;
-        }
-  
-    private:
-        int m_data;
+public:
+    ExampleClass(int t_data)
+    : m_data(t_data) {
+    }
+
+    int getData() const {
+        return m_data;
+    }
+
+private:
+    int m_data;
 };
 ```
 
@@ -34,18 +34,18 @@ class ExampleClass {
 
 int main(void) {
 
-        int revenue = 80;               
-        int cost = 50;
+    int revenue = 80;               
+    int cost = 50;
 
-        int returnOnInvestment;                       
+    int returnOnInvestment;                       
 
-        returnOnInvestment = (100 * (revenue - cost)) / cost;
+    returnOnInvestment = (100 * (revenue - cost)) / cost;
 
-        if (roi >= 0) {                
-            printf ("%d\n", returnOnInvestment );
-        }
+    if (roi >= 0) {                
+        printf ("%d\n", returnOnInvestment );
+    }
 
-        return 0;
+    return 0;
 }
 ```
 
@@ -53,7 +53,7 @@ int main(void) {
 Put brackets on the same line as the statement.
 ```cpp
 if ( goingToCrash() ) {
-        doNot();
+    doNot();
 }
 ```
 
@@ -61,13 +61,13 @@ The closing bracket is  alone on the closing line. The same rules apply for the 
 
 ```cpp
 if ( goingToCrash() ) {
-	..
+    ..
 }
 else if ( maybeGoingToCrash() ) {
-	...
+    ...
 }
 else {
-	....
+    ....
 }
 ```
 Loops should follow the same indentation rules e.g.
