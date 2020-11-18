@@ -1,15 +1,15 @@
 To create a release click on "release" in the header containing commits, branches and collaborators. Then click on "Draft new release" and enter the relevant info and select the relevant branch. 
 
 ### Release numbers 
-The version system is defined as follows: \<master\>.\<dev\>.\<iteration\>. 
-At the time of writing we have not released anything from master, but have made one development release from dev. This gives us release 0.1.0, aka "Drottning Kristina"
+The version system is defined according to the [semantic versioning](https://semver.org/) system. This means the version number is defined as v<MAJOR>.<MINOR>.<PATCH> e.g. v1.5.2 where
+* MAJOR is incremented when non-backward compatible functionality is implemented.
+* MINOR is incremented when backward compatible functionality is implemented.
+* PATCH is incremented when backward compatible bugfixes and small changes are implemented.
 
-An X is added to the end "0.1.x" to indicate that you have added functionality to dev that is not yet subject to a release.  
+If you are creating a release and wish to mark it as "not production ready" e.g. an implementation used during a demo, append the suffix "-alpha" or "-beta" depending on how hacky the code is.
 
 ### Software
-If you add create a new release this should of course also be reflected in the software. For anything Qt the main.cpp should use the following: QCoreApplication::setApplicationName(__APP_NAME__). App name should be defined in a .h file and there you should add the new version number before adding your creating the new release.   
-
-For Maestro this is defined in a text file "version.txt" which should also be updated if the server gets a new release. 
+If you add create a new release this should of course also be reflected in the software. In many cases this means changing the value of a defined string. For anything Qt the main.cpp should use the following: QCoreApplication::setApplicationName(__APP_NAME__). App name should be defined in a .h file and there you should add the new version number before adding your creating the new release.
 
 
  
