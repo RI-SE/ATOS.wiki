@@ -27,9 +27,17 @@ In order for the current version of the BTS-feature to work, there following cri
 
 To trigger the back to start event in Maestro, you need to send a REMOTE_CONTROL_MANOEVRE MSCP-message to Maestro. This will trigger the function in the BackToStart-module that will generate BTS-trajectories. 
 
-### How to use in the GUC
+### How to use with the GUC
 
 1. Load and run a scenario. More info on how to do this can be found [here](#).
 
-2. Make sure that the OCS is in "connected" state.
-![](https://ibb.co/kghw6nP)
+2. Make sure that the OCS is in "connected" state and that the test object is at the end of its trajectory.
+![](https://i.ibb.co/Z6hF1sb/image.png)
+
+3. Press "RemoteControl On" and then press "Back To Start"
+![](https://i.ibb.co/yBKR2cB/image.png)
+
+4. Verify that the trajectories looks good and choose whether to use them or discard them. 
+![](https://i.ibb.co/CmYfHwv/image.png)
+
+5. Run the newly loaded scenario by initialising, connecting, Arming, and starting in the normal fashion. Once the scenario is done, your objects should be all back in place.
