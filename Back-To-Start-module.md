@@ -28,3 +28,8 @@ In order for the current version of the BTS-feature to work, there following cri
 To trigger the back to start event in Maestro, you need to send a REMOTE_CONTROL_MANOEVRE MSCP-message to Maestro. This will trigger the function in the BackToStart-module that will generate BTS-trajectories. 
 
 ### How to use in the GUC
+
+1. Load and run a scenario. More info on how to do this can be found [here](#).
+file:///home/hyle/Downloads/image.psd(1).png
+
+2. Make sure that the OCS is in "connected" state and 
