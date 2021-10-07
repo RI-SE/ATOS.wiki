@@ -30,6 +30,6 @@ To trigger the back to start event in Maestro, you need to send a REMOTE_CONTROL
 ### How to use in the GUC
 
 1. Load and run a scenario. More info on how to do this can be found [here](#).
-file:///home/hyle/Downloads/image.psd(1).png
 
-2. Make sure that the OCS is in "connected" state and 
+2. Make sure that the OCS is in "connected" state.
+![](file:///home/hyle/Downloads/image.psd(1).png)
