@@ -1,4 +1,4 @@
-# Back To Start# 
+# Back To Start
 
 The Back To Start functionality is based on the BackToStart Maestro-module which can run alongside other modules on the Maestro server.
 
@@ -31,13 +31,13 @@ To trigger the back to start event in Maestro, you need to send a REMOTE_CONTROL
 
 1. Load and run a scenario. More info on how to do this can be found [here](#).
 
-2. Make sure that the OCS is in "connected" state and that the test object is at the end of its trajectory.
+2. Make sure that the OCS is in "connected" state and that the test object is at the end of its trajectory. <br>
 ![](https://i.ibb.co/Z6hF1sb/image.png)
 
-3. Press "RemoteControl On" and then press "Back To Start"
+3. Press "RemoteControl On" and then press "Back To Start" <br>
 ![](https://i.ibb.co/yBKR2cB/image.png)
 
-4. Verify that the trajectories looks good and choose whether to use them or discard them. 
+4. Verify that the trajectories looks good and choose whether to use them or discard them.  <br>
 ![](https://i.ibb.co/CmYfHwv/image.png)
 
 5. Run the newly loaded scenario by initialising, connecting, Arming, and starting in the normal fashion. Once the scenario is done, your objects should be all back in place.
