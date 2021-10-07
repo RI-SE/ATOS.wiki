@@ -32,4 +32,4 @@ To trigger the back to start event in Maestro, you need to send a REMOTE_CONTROL
 1. Load and run a scenario. More info on how to do this can be found [here](#).
 
 2. Make sure that the OCS is in "connected" state.
-![](file:///home/hyle/Downloads/image.psd(1).png)
+![](https://ibb.co/kghw6nP)
