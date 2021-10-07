@@ -38,6 +38,6 @@ To trigger the back to start event in Maestro, you need to send a REMOTE_CONTROL
 ![](https://i.ibb.co/yBKR2cB/image.png)
 
 4. Verify that the trajectories looks good and choose whether to use them or discard them.  <br>
-![](https://i.ibb.co/CmYfHwv/image.png)
+![](https://i.ibb.co/KDzdQQP/image-psd-2.png)
 
 5. Run the newly loaded scenario by initialising, connecting, Arming, and starting in the normal fashion. Once the scenario is done, your objects should be all back in place.
