@@ -11,6 +11,4 @@
 * [Maestro CMake information](https://github.com/RI-SE/Maestro/wiki/CMake)
 * [Trigger and Action configuration with example](https://github.com/RI-SE/Maestro/wiki/Trigger-and-Action-Documentation)
 
-### Server
-* [Lindholmen Maestro Test Server](https://github.com/RI-SE/Maestro/wiki/Local-Meastro-%5BLindholmen%5D)
 
